@@ -1,6 +1,6 @@
 [package]
 name = "lune"
-version = "0.11.2-uplift.5"
+version = "0.11.2-uplift.6"
 edition = "2024"
 license = "MPL-2.0"
 repository = "https://github.com/lune-org/lune"

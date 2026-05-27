@@ -1518,7 +1518,7 @@ dependencies = [
 
 [[package]]
 name = "lune"
-version = "0.11.2-uplift.5"
+version = "0.11.2-uplift.6"
 dependencies = [
  "anyhow",
  "async-fs",
